@@ -1,0 +1,37 @@
+{
+  "data": [
+    {
+      "id": "fixture-creator-video",
+      "intId": "legacy-fixture-id",
+      "title": "Creator video",
+      "user": {
+        "blogUrl": "fixture_creator",
+        "name": "Creator fixture"
+      },
+      "subscriptionLevel": {
+        "name": "Supporter"
+      },
+      "data": [
+        {
+          "type": "video"
+        }
+      ]
+    },
+    {
+      "id": "fixture-text-only",
+      "user": {
+        "blogUrl": "fixture_creator"
+      },
+      "data": [
+        {
+          "type": "text",
+          "content": "Not a video"
+        }
+      ]
+    }
+  ],
+  "extra": {
+    "offset": "fixture-creator-next",
+    "isLast": false
+  }
+}

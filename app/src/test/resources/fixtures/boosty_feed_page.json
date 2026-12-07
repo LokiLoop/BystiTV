@@ -1,0 +1,56 @@
+{
+  "data": {
+    "posts": [
+      {
+        "id": "fixture-feed-video",
+        "title": "Fixture feed video",
+        "createdAt": 1700000000,
+        "hasAccess": true,
+        "user": {
+          "blogUrl": "https://boosty.to/fixture_creator/",
+          "name": "Fixture creator"
+        },
+        "data": [
+          {
+            "type": "text",
+            "content": "Fixture description"
+          },
+          {
+            "type": "ok_video",
+            "defaultPreview": "https://cdn.example.test/preview.jpg",
+            "duration": 95,
+            "playerUrls": [
+              {
+                "type": "low",
+                "url": "https://cdn.example.test/low.m3u8"
+              },
+              {
+                "type": "full_hd",
+                "url": "https://cdn.example.test/full.mp4"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "fixture-locked-video",
+        "title": "Locked fixture",
+        "hasAccess": false,
+        "user": {
+          "blogUrl": "fixture_creator",
+          "name": "Fixture creator"
+        },
+        "data": [
+          {
+            "type": "ok_video",
+            "url": "https://cdn.example.test/locked.mp4"
+          }
+        ]
+      }
+    ]
+  },
+  "extra": {
+    "offset": "fixture-cursor-2",
+    "isLast": false
+  }
+}

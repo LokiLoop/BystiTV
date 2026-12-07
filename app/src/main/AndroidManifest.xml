@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <queries>
+        <intent>
+            <action android:name="android.intent.action.VIEW"/>
+            <data android:mimeType="video/*"/>
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.GET_CONTENT"/>
+            <data android:mimeType="video/*"/>
+        </intent>
+    </queries>
+    <uses-permission android:name="android.permission.INTERNET"/>
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/>
+    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE"/>
+    <uses-permission android:name="android.permission.WAKE_LOCK"/>
+    <uses-permission android:name="android.permission.REQUEST_INSTALL_PACKAGES"/>
+    <uses-feature android:name="android.software.leanback" android:required="true"/>
+    <uses-feature android:name="android.hardware.touchscreen" android:required="false"/>
+    <application
+        android:allowBackup="false"
+        android:label="BYSTI TV"
+        android:icon="@mipmap/ic_launcher"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:banner="@drawable/tv_banner"
+        android:theme="@android:style/Theme.Material.NoActionBar"
+        android:usesCleartextTraffic="false">
+        <provider
+            android:name="androidx.core.content.FileProvider"
+            android:authorities="${applicationId}.updates"
+            android:exported="false"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/update_file_paths"/>
+        </provider>
+        <activity android:name=".BystiSettingsActivity" android:exported="false" android:screenOrientation="landscape"/>
+        <activity android:name=".BystiCatalogActivity" android:exported="false" android:screenOrientation="landscape"/>
+        <activity android:name=".BystiPairingActivity" android:exported="false" android:screenOrientation="landscape"/>
+        <activity android:name=".BystiPhoneLoginActivity" android:exported="false" android:screenOrientation="landscape"/>
+        <activity android:name=".VideoPreviewActivity" android:exported="false" android:screenOrientation="landscape"/>
+        <activity android:name=".CreatorFeedActivity" android:exported="false" android:screenOrientation="landscape"/>
+        <activity android:name=".SubscriptionLevelsActivity" android:exported="false" android:screenOrientation="landscape"/>
+        <activity android:name=".ComposeCatalogActivity" android:exported="false" android:screenOrientation="landscape"/>
+        <activity android:name=".CreatorSearchActivity" android:exported="false" android:screenOrientation="landscape"/>
+        <activity android:name=".ComposeSubscriptionsActivity" android:exported="false" android:screenOrientation="landscape"/>
+        <activity android:name=".ComposeHistoryActivity" android:exported="false" android:screenOrientation="landscape"/>
+        <activity android:name=".ComposeTagsActivity" android:exported="false" android:screenOrientation="landscape"/>
+        <activity android:name=".ComposeLiveActivity" android:exported="false" android:screenOrientation="landscape"/>
+        <activity android:name=".NativePlayerActivity" android:exported="false" android:screenOrientation="landscape"/>
+        <activity android:name=".BoostyWebActivity" android:exported="false" android:screenOrientation="landscape"/>
+        <activity android:name=".MainActivity" android:exported="true" android:screenOrientation="landscape">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LEANBACK_LAUNCHER"/>
+            </intent-filter>
+        </activity>
+    </application>
+</manifest>
